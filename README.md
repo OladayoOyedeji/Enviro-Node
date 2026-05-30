@@ -31,5 +31,4 @@ pio run && wokwi-cli .
  
 ```bash
 mosquitto_sub -h broker.hivemq.com -t "enviro/data" -v
-``
-`
+```
